@@ -64,6 +64,7 @@ rules:
   - PROCESS-NAME,com.utflc.haitong.hxlx.oa,DIRECT
   # > Personal Use(for website)
   - DOMAIN-SUFFIX,homeassistant.local,DIRECT
+  - DOMAIN-SUFFIX,cn,DIRECT
   - DOMAIN-SUFFIX,x.com,Config_Lu
   - DOMAIN-KEYWORD,zaobao.com,Config_Lu
   - DOMAIN-SUFFIX,lumalabs.ai,Config_Lu
