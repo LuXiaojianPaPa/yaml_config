@@ -2,7 +2,7 @@
 mixed-port: 7890
 
 # 设置为 true 以允许来自其他 LAN IP 地址的连接
-allow-lan: false
+allow-lan: true
 
 # 仅当 `allow-lan` 为 `true` 时有效
 # '*': 绑定所有 IP 地址
@@ -19,12 +19,12 @@ log-level: debug
 ipv6: false
 
 # RESTful Web API 监听地址
-external-controller: 127.0.0.1:9090
+external-controller: 0.0.0.0:9090
 
 # DNS 服务设置
 # 此部分是可选的. 当不存在时, DNS 服务将被禁用.
 dns:
-  enable: false
+  enable: true
   listen: 0.0.0.0:53
   ipv6: false # 当为 false 时, AAAA 查询的响应将为空
 
@@ -56,12 +56,6 @@ proxy-groups:
 rules:
 
   # > Personal Use
-  # > Personal Use(for app)
-  #  - PROCESS-NAME,com.woodpecker.wwatch,Woodpecker_noerror
-  - PROCESS-NAME,hello.litiaotiao.app,REJECT
-  - PROCESS-NAME,com.talkme.ai.language,Config_Lu
-  - PROCESS-NAME,atws.app,DIRECT
-  - PROCESS-NAME,com.utflc.haitong.hxlx.oa,DIRECT
   # > Personal Use(for website)
   - DOMAIN-SUFFIX,homeassistant.local,DIRECT
   - DOMAIN-SUFFIX,cn,DIRECT
